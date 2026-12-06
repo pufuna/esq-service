@@ -1,0 +1,8 @@
+{
+  "name": "esq-hv-service",
+  "productName": "ESQ HV Service",
+  "version": "2.13.0",
+  "description": "Сервисная программа для высоковольтного оборудования ESQ (Modbus RTU / TCP)",
+  "author": "ООО «Элком»",
+  "main": "loader.js"
+}

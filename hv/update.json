@@ -1,0 +1,53 @@
+{
+ "version": "2.13.0",
+ "edition": "hv",
+ "date": "2026-12-06",
+ "notes": [],
+ "files": [
+  {
+   "name": "package.json",
+   "size": 293,
+   "sha256": "5ef9bd263cb10202b5ec77105c5787630fb971365d3d468ddcddef7f92a87f4f"
+  },
+  {
+   "name": "loader.js",
+   "size": 2658,
+   "sha256": "2e0b7b4adff297fa7d8e82c673750c8a93b1da9052c38aa8029bcebc1e6bc261"
+  },
+  {
+   "name": "esq.asar",
+   "size": 3213632,
+   "sha256": "b3ec30f1ad0511b907bf67d0151ee050ab3b09dee35c37d114472745de72baec"
+  },
+  {
+   "name": "icon.ico",
+   "size": 26597,
+   "sha256": "e84bd21619075bfbff3c778cb6994a45476b2c229ee8c1ffa61dadda7d0cfb22"
+  },
+  {
+   "name": "doc_ESQ_Service_manual_2.13.pdf",
+   "size": 7540133,
+   "sha256": "986564605321a5668a39dc3140969e2c71774ed8030e945f46fb85ffb825ed65"
+  },
+  {
+   "name": "doc_RE_ESQ_F_ME800.pdf",
+   "size": 3751299,
+   "sha256": "9de20fde1c4751e78d564b12f1b5547c4faba9174a97dd24c1405f81758e712e"
+  },
+  {
+   "name": "doc_RE_ESQ_F_ME800-R.pdf",
+   "size": 6247843,
+   "sha256": "17a4b0fe96460e8c254d47b45f7115610436cf6f2fc440615cd3ab934c150812"
+  },
+  {
+   "name": "doc_MB_ESQ_F_ME800S.pdf",
+   "size": 203031,
+   "sha256": "faa23b15e801fca34fd57035f998a7825d006301c451d3e955b66501c9d11d98"
+  },
+  {
+   "name": "doc_RE_ESQ_F_HVS.pdf",
+   "size": 882545,
+   "sha256": "28da1628f1f425ccf8a56c5e12825fa44cec493ecd79490d4595eeb96a5d5d68"
+  }
+ ]
+}
