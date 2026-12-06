@@ -16,8 +16,8 @@
   },
   {
    "name": "esq.asar",
-   "size": 3213632,
-   "sha256": "b3ec30f1ad0511b907bf67d0151ee050ab3b09dee35c37d114472745de72baec"
+   "size": 3220255,
+   "sha256": "2e864c673c232f3316f40a7fe62555a133adf6ec4c97902d62f45f26722ba20b"
   },
   {
    "name": "icon.ico",
@@ -26,8 +26,8 @@
   },
   {
    "name": "doc_ESQ_Service_manual_2.13.pdf",
-   "size": 7540133,
-   "sha256": "986564605321a5668a39dc3140969e2c71774ed8030e945f46fb85ffb825ed65"
+   "size": 7538446,
+   "sha256": "ca915805ae8962eae4481dbe8d75cace83f274c3583cd361de2b3369a4fa844d"
   },
   {
    "name": "doc_RE_ESQ_F_ME800.pdf",
