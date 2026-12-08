@@ -1,5 +1,5 @@
 {
- "version": "2.14.0",
+ "version": "2.14.1",
  "edition": "hv",
  "date": "2026-12-08",
  "notes": [],
@@ -7,7 +7,7 @@
   {
    "name": "package.json",
    "size": 293,
-   "sha256": "9f45ed61e33a0a7266f625e48bbe4ed95076ed1aa7e97d4dac6862840cab7798"
+   "sha256": "9bacb79afcff1392c74603a32bab1602342e6b024af9d7d49c306917d4cf3659"
   },
   {
    "name": "loader.js",
@@ -16,8 +16,8 @@
   },
   {
    "name": "esq.asar",
-   "size": 3382309,
-   "sha256": "b215a20bb0658d27e7d4131a858260ebda7903429a50c88035ef68975ea85a6e"
+   "size": 3382797,
+   "sha256": "61cc9519e5446c07cb2aac97b3db4f367c7395513096337fa5b3faeb392b3373"
   },
   {
    "name": "icon.ico",
@@ -26,8 +26,8 @@
   },
   {
    "name": "doc_ESQ_Service_manual_2.14.pdf",
-   "size": 7962555,
-   "sha256": "b4b1b3de32829c01683450adfbbc9fa0edb8f48b9d213ae0f81130dbcb396f28"
+   "size": 7961028,
+   "sha256": "e5b775f9cbc3c6590616e84de2711e2db3bd41d70c298b09690818c817de42e4"
   },
   {
    "name": "doc_RE_ESQ_F_ME800.pdf",

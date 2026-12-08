@@ -1,5 +1,5 @@
 {
- "version": "2.14.0",
+ "version": "2.14.1",
  "edition": "lv",
  "date": "2026-12-08",
  "notes": [],
@@ -7,7 +7,7 @@
   {
    "name": "package.json",
    "size": 320,
-   "sha256": "7f6d053b171123b8806a8d1f5bae3d4bf6a5955dc972ad1cb45bae35fff77d8b"
+   "sha256": "507ae8808c05d60ffed85fa223f4ce52dbe67b6f274ab9d10c871fa7fa49ce31"
   },
   {
    "name": "loader.js",
@@ -16,8 +16,8 @@
   },
   {
    "name": "esq.asar",
-   "size": 3383111,
-   "sha256": "9489cbf9fcebeffb4fc96bc453dfdd54bfefd32bf8708053688fc8de71c69925"
+   "size": 3383594,
+   "sha256": "8135a68a4909e9af43924f22d69c7b16780dbbcc13fa0b8f679930e89d4fb836"
   },
   {
    "name": "icon.ico",
@@ -26,8 +26,8 @@
   },
   {
    "name": "doc_ESQ_Service_manual_2.14.pdf",
-   "size": 13341808,
-   "sha256": "a4148bb4ce3167934cb01029a2801043e971bb321af658c135d81db4fe84e07a"
+   "size": 13415614,
+   "sha256": "184344db29b453058ac5546967cad0ae311ae854aef5fb125fcd9f0b0bd1981d"
   },
   {
    "name": "doc_RE_ESQ-500-600.pdf",
