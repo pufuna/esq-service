@@ -1,7 +1,7 @@
 {
   "name": "esq-me800-service",
   "productName": "ESQ F ME800 Service",
-  "version": "2.14.1",
+  "version": "2.15.0",
   "description": "Сервисная программа для низковольтных преобразователей частоты ESQ (Modbus RTU / TCP)",
   "author": "ООО «Элком»",
   "main": "loader.js"
