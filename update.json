@@ -1,13 +1,13 @@
 {
- "version": "2.15.1",
+ "version": "2.15.2",
  "edition": "lv",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "notes": [],
  "files": [
   {
    "name": "package.json",
    "size": 320,
-   "sha256": "237d16a3530eb143f5f39d6e979d339cd2370012528df5f321d263d43e799dc7"
+   "sha256": "fcc88912353111ee3a4f038ec0be9550ab6dabadcee9033061ff24157b23ec0a"
   },
   {
    "name": "loader.js",
@@ -16,8 +16,8 @@
   },
   {
    "name": "esq.asar",
-   "size": 4260615,
-   "sha256": "49c3310b52437101b02a4807749441dce211b00c85f332412126e93cc2dd1e6a"
+   "size": 4261359,
+   "sha256": "ff2b12274cba2dbb9e74dcc1d1746e82f87549faba6e0ca01e4d50fb4d2f8e72"
   },
   {
    "name": "icon.ico",
